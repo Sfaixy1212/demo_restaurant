@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #E2725B; /* terracotta */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #6B8E23; /* olive-green */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #D4AF37; /* gold */
+    --color-accent-foreground: #2C1810; /* espresso */
+    
+    /* Background Colors */
+    --color-background: #FEFCF8; /* warm-ivory */
+    --color-foreground: #2C1810; /* espresso */
+    
+    /* Surface Colors */
+    --color-card: #F7F3ED; /* cream */
+    --color-card-foreground: #2C1810; /* espresso */
+    
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2C1810; /* espresso */
+    
+    /* Muted Colors */
+    --color-muted: #F7F3ED; /* cream */
+    --color-muted-foreground: #5D4E42; /* warm-charcoal */
+    
+    /* Border & Input */
+    --color-border: rgba(226, 114, 91, 0.2); /* terracotta-20 */
+    --color-input: #F7F3ED; /* cream */
+    --color-ring: #E2725B; /* terracotta */
+    
+    /* Status Colors */
+    --color-success: #7BA428; /* basil-green */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    --color-warning: #E8A317; /* saffron */
+    --color-warning-foreground: #2C1810; /* espresso */
+    
+    --color-error: #C85450; /* paprika */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    --color-destructive: #C85450; /* paprika */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Conversion Colors */
+    --color-conversion: #D2691E; /* tuscan-orange */
+    --color-conversion-foreground: #FFFFFF; /* white */
+    
+    /* Typography */
+    --font-headline: 'Crimson Text', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+    --font-accent: 'Italiana', serif;
+    
+    /* Spacing */
+    --spacing-base: 8px;
+    
+    /* Shadows */
+    --shadow-subtle: 0 2px 8px rgba(139, 69, 19, 0.1);
+    --shadow-card: 0 1px 3px rgba(44, 24, 16, 0.08);
+    
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-body;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  @keyframes scroll {
+    0% {
+      transform: translateY(-100%);
+    }
+    100% {
+      transform: translateY(100%);
+    }
+  }
+  
+  .animate-scroll {
+    animation: scroll 2s ease-in-out infinite;
+  }
+}
